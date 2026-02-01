@@ -1,0 +1,19 @@
+{
+  "hooks": {
+    "Stop": [
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 ~/.claude/hooks/play_random_audio.py"
+          },
+          {
+            "type": "command",
+            "command": "python3 ~/.claude/hooks/macos_notification.py"
+          }
+        ]
+      }
+    ]
+  }
+}
